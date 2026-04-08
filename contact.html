@@ -1,0 +1,395 @@
+<!-- Contact Us -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link rel="stylesheet" href="src/output.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-background text-on-background font-body selection:bg-primary-container selection:text-white"
+  >
+    <!-- TopNavBar (Shared Component) -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#131313]/70 backdrop-blur-md shadow-[0_40px_40px_0_rgba(147,0,16,0.05)]"
+    >
+      <div
+        class="flex justify-between items-center px-12 py-6 w-full max-w-full"
+      >
+        <div
+          class="text-2xl font-['Noto_Serif'] font-black uppercase tracking-widest text-white"
+        >
+          YSD Hotel
+        </div>
+        <div class="hidden md:flex gap-10 items-center">
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            href="rooms.html"
+            >Rooms</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            href="restaurant.html"
+            >Restaurant</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            href="lounge.html"
+            >Lounge</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            href="about.html"
+            >About</a
+          >
+          <a
+            class="text-[#D32F2F] border-b-2 border-[#D32F2F] pb-1 font-['Noto_Serif'] font-bold tracking-tight"
+            href="contact.html"
+            >Contact</a
+          >
+        </div>
+        <button
+          class="bg-signature-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:scale-90 transition-all duration-200"
+        >
+          Book Now
+        </button>
+      </div>
+    </nav>
+    <main class="pt-32 pb-24">
+      <!-- Hero Header -->
+      <section class="px-12 mb-20 text-center md:text-left">
+        <span
+          class="block text-primary text-xs tracking-[0.2em] font-label uppercase mb-4"
+          >Inquiry &amp; Support</span
+        >
+        <h1
+          class="font-headline text-5xl md:text-7xl font-black text-on-background tracking-tighter leading-[1.1]"
+        >
+          Connect With Us
+        </h1>
+      </section>
+      <!-- Main Content Grid -->
+      <section
+        class="px-12 max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16"
+      >
+        <!-- Left Column: Contact Details -->
+        <div class="lg:col-span-5 space-y-12">
+          <div class="space-y-10">
+            <div class="group">
+              <h3 class="font-headline text-2xl text-on-background mb-4">
+                Location
+              </h3>
+              <p
+                class="text-on-surface-variant font-body leading-relaxed text-lg"
+              >
+                Tipper Road, Nsukara, Uyo<br />
+                Akwa Ibom State, Nigeria
+              </p>
+            </div>
+            <div class="group">
+              <h3 class="font-headline text-2xl text-on-background mb-4">
+                Inquiries
+              </h3>
+              <div class="space-y-3">
+                <div class="flex items-center gap-4">
+                  <span
+                    class="material-symbols-outlined text-primary text-xl"
+                    data-icon="call"
+                    >call</span
+                  >
+                  <span class="text-on-surface-variant font-body"
+                    >+234-5550-9821</span
+                  >
+                </div>
+                <div class="flex items-center gap-4">
+                  <span
+                    class="material-symbols-outlined text-primary text-xl"
+                    data-icon="mail"
+                    >mail</span
+                  >
+                  <span class="text-on-surface-variant font-body"
+                    >concierge@ysdhotel.jp</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="group">
+              <h3 class="font-headline text-2xl text-on-background mb-4">
+                WhatsApp Direct
+              </h3>
+              <p class="text-on-surface-variant font-body mb-6">
+                Connect instantly with our 24/7 concierge for travel
+                arrangements and dinner reservations.
+              </p>
+              <button
+                class="flex items-center gap-3 bg-[#6DAA2C]/10 border border-[#6DAA2C]/20 text-[#6DAA2C] px-6 py-4 rounded-xl font-bold transition-all duration-400 hover:bg-[#6DAA2C] hover:text-white"
+              >
+                <span class="material-symbols-outlined" data-icon="chat"
+                  >chat</span
+                >
+                Chat with us on WhatsApp
+              </button>
+            </div>
+          </div>
+          <!-- Static Map Placeholder -->
+          <div
+            class="rounded-xl overflow-hidden aspect-video bg-surface-container-low relative group"
+          >
+            <img
+              alt="Modern minimalist map of Tokyo city center"
+              class="w-full h-full object-cover grayscale opacity-50 transition-transform duration-700 group-hover:scale-110"
+              data-alt="Modern minimalist street map of Tokyo city center in dark mode aesthetics with red accent markers"
+              data-location="Tokyo"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXIn0KIvhdEaJQzoTSh7B_eRJ66Dfgd98qgwKounmJjLkOLKuoH5hTzJpXlJktP0CpziFYgQnoMzfi6xUFXvMotf7B1thvKoRHZBPwc8JOZbG7_UGq9f3o2IMHELfnR9dCtJcLRSZ0VdAlKmrV01XIyAygW4oK6TcAj3YL5CxvUYFLvX6iXnozR1I8e-JMWJpH7ZolifJPtGXJgIorzwN6KwJPxNDjVwHYzzITrtRQs9-wZLGap6bRWXCIimKcy2VxZ2fOsVkyXA"
+            />
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="w-12 h-12 bg-primary rounded-full flex items-center justify-center shadow-[0_0_40px_rgba(211,47,47,0.4)]"
+              >
+                <span
+                  class="material-symbols-outlined text-on-primary"
+                  data-icon="location_on"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >location_on</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Right Column: Contact Form -->
+        <div
+          class="lg:col-span-7 bg-surface-container-low p-8 md:p-12 rounded-xl relative"
+        >
+          <h2 class="font-headline text-3xl mb-8">Send an Inquiry</h2>
+          <form class="space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="space-y-2">
+                <label
+                  class="block font-label text-[10px] tracking-[0.2em] text-on-surface-variant uppercase"
+                  >Name</label
+                >
+                <input
+                  class="w-full bg-surface-container-high border-none text-on-background rounded-lg py-4 px-5 focus:ring-1 focus:ring-primary placeholder:text-gray-600 transition-all"
+                  placeholder="Johnathan Doe"
+                  type="text"
+                />
+              </div>
+              <div class="space-y-2">
+                <label
+                  class="block font-label text-[10px] tracking-[0.2em] text-on-surface-variant uppercase"
+                  >Email Address</label
+                >
+                <input
+                  class="w-full bg-surface-container-high border-none text-on-background rounded-lg py-4 px-5 focus:ring-1 focus:ring-primary placeholder:text-gray-600 transition-all"
+                  placeholder="john@curated.com"
+                  type="email"
+                />
+              </div>
+            </div>
+            <div class="space-y-2">
+              <label
+                class="block font-label text-[10px] tracking-[0.2em] text-on-surface-variant uppercase"
+                >Subject</label
+              >
+              <select
+                class="w-full bg-surface-container-high border-none text-on-background rounded-lg py-4 px-5 focus:ring-1 focus:ring-primary transition-all appearance-none"
+              >
+                <option>General Inquiry</option>
+                <option>Room Reservation</option>
+                <option>Events &amp; Weddings</option>
+                <option>Restaurant Booking</option>
+                <option>Media &amp; PR</option>
+              </select>
+            </div>
+            <div class="space-y-2">
+              <label
+                class="block font-label text-[10px] tracking-[0.2em] text-on-surface-variant uppercase"
+                >Your Message</label
+              >
+              <textarea
+                class="w-full bg-surface-container-high border-none text-on-background rounded-lg py-4 px-5 focus:ring-1 focus:ring-primary placeholder:text-gray-600 transition-all resize-none"
+                placeholder="How can we assist your stay?"
+                rows="5"
+              ></textarea>
+            </div>
+            <button
+              class="w-full md:w-auto gradient-cta px-12 py-5 rounded-xl text-on-primary font-bold tracking-widest uppercase text-sm shadow-[0_20px_40px_rgba(211,47,47,0.2)] hover:shadow-none transition-all duration-400"
+              type="submit"
+            >
+              Submit Message
+            </button>
+          </form>
+        </div>
+      </section>
+      <!-- Editorial Break Image -->
+      <section class="mt-32 px-12">
+        <div class="w-full h-[614px] overflow-hidden rounded-xl">
+          <img
+            alt="Luxury hotel lobby hallway with dramatic lighting"
+            class="w-full h-full object-cover opacity-80"
+            data-alt="Wide shot of a luxury hotel lobby featuring dark marble floors, warm recessed lighting, and modern sculpture at dusk"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSYLp1frok-uflJesfZtpPwQ0XREFvCA-Ka0gWvc4jsWCL9qWw4CAYvgu8lC53ixu5w3Xu7jMrJQVwx_LVqVOh0n1wpYsrvBm0Xh8u3GrjYbY9f1LR5Hyn1eXJTdQhNSrJPEVjoh5aC4yy18keDqhVjhypXt8jLA36K4m7qFZeC6MQ-C9mmYbBO9WUmK1a2Q_AhK3D_j_lrvE3-GeU20YFI5Y7NRqCGsNoDvptSTEQBgqC5IEvcqsWNfQue3wKwxv0wXqA1UkAxw"
+          />
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-[#0E0E0E] w-full py-16 px-6 md:px-12 tonal-shift-from-surface"
+    >
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+        <div class="space-y-6">
+          <div
+            class="font-['Noto_Serif'] text-lg text-[#D32F2F] font-black uppercase tracking-widest"
+          >
+            YSD Hotel
+          </div>
+          <p class="text-gray-500 font-['Inter'] leading-relaxed text-sm">
+            Redefining luxury through reliability and sustainable comfort. 24/7
+            power, premium amenities, and the modern touch.
+          </p>
+          <div class="flex gap-4">
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined text-sm" data-icon="share"
+                >share</span
+              ></a
+            >
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined text-sm" data-icon="mail"
+                >mail</span
+              ></a
+            >
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span
+                class="material-symbols-outlined text-sm"
+                data-icon="public"
+                >public</span
+              ></a
+            >
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Navigation</h4>
+          <ul class="space-y-3 font-['Inter'] text-sm">
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Rooms</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Restaurant</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >About</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Company</h4>
+          <ul class="space-y-3 font-['Inter'] text-sm">
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Privacy Policy</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Terms of Service</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Sustainability</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Careers</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Contact</h4>
+          <div class="space-y-4 font-['Inter'] text-sm text-gray-500">
+            <div class="flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="location_on"
+                >location_on</span
+              >
+              <span>Tipper Road, Nsukara, Uyo, Akwa Ibom State</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="call"
+                >call</span
+              >
+              <span>+234 800 YSD HOTEL</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="bolt"
+                >bolt</span
+              >
+              <span>24/7 Guaranteed Power</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-16 pt-8 border-t border-outline-variant/10 text-center">
+        <p class="text-gray-500 text-xs font-['Inter']">
+          © 2024 YSD Hotel. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+  <script src="src/app.js"></script>
+</html>

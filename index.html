@@ -1,0 +1,603 @@
+<!-- Homepage -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>YSD Hotel | Comfort, Reliability &amp; 24/7 Power</title>
+    <link rel="stylesheet" href="src/output.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-background text-on-background font-body antialiased">
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#131313]/70 backdrop-blur-md shadow-[0_40px_40px_0_rgba(147,0,16,0.05)]"
+    >
+      <div
+        class="flex justify-between items-center px-6 md:px-12 py-6 w-full max-w-full"
+      >
+        <div
+          class="text-2xl font-['Noto_Serif'] font-black uppercase tracking-widest text-white"
+        >
+          YSD Hotel
+        </div>
+        <!-- Desktop Links -->
+        <div
+          class="hidden md:flex items-center space-x-8 font-['Noto_Serif'] font-bold tracking-tight"
+        >
+          <a
+            class="text-[#D32F2F] border-b-2 border-[#D32F2F] pb-1"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="rooms.html"
+            >Rooms</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="restaurant.html"
+            >Restaurant</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="lounge.html"
+            >Lounge</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="about.html"
+            >About</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="contact.html"
+            >Contact</a
+          >
+        </div>
+        <button
+          class="cta-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:shadow-lg"
+        >
+          Book Now
+        </button>
+      </div>
+    </nav>
+    <main>
+      <!-- Hero Section -->
+      <section
+        class="relative mt-[80px] h-screen flex items-center overflow-hidden"
+      >
+        <div class="absolute inset-0 z-0">
+          <img
+            class="w-full h-full object-cover"
+            data-alt="cinematic wide angle shot of a luxury hotel exterior at dusk with warm golden lighting glowing from large windows against deep charcoal skies"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKSXCyuIHQHktjDlv8SCim-So7WAqhvYn67aFKcPOYay8EkD9pXbHWMCZZoVlpowJiav0bJyhVMKmk2fSiZM7Z41l8JPGB2UtCjge0DigK5CH38HzGBh1EGxXwifKjLo3qD9FRyCrSKA6T8leZPgT2pzPKNsaijZehkTjQ3eRtRRi4muGm6uWyVYM8qk4wW14dBmYecsjBEq0AxGoENOTGnGFmGR80035TVZcghNUdOcZenI6P1mW4CCskiQMahBI-E5cuLeRfOQ"
+          />
+          <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        <div class="relative z-10 px-6 md:px-24 max-w-6xl">
+          <div class="mb-6 flex items-center gap-4">
+            <span class="w-12 h-[1px] bg-primary"></span>
+            <span
+              class="font-label text-xs uppercase tracking-[0.2em] text-primary"
+              >The Modern Curator</span
+            >
+          </div>
+          <h1
+            class="text-5xl md:text-6xl font-headline font-black leading-[1.1] mb-8 text-white tracking-tight"
+          >
+            Comfort, Reliability &amp;
+            <span class="text-primary-fixed">24/7 Power</span> You Can Trust
+          </h1>
+          <p
+            class="text-lg md:text-xl text-gray-300 max-w-2xl mb-12 leading-relaxed"
+          >
+            Experience luxury redefined with our solar-powered, uninterrupted
+            electricity and premium amenities. Your sanctuary in the heart of
+            the city.
+          </p>
+          <div class="flex flex-col md:flex-row gap-6">
+            <button
+              class="cta-gradient px-10 py-5 rounded-xl font-headline font-bold text-lg text-white shadow-xl hover:scale-105 transition-transform duration-500"
+            >
+              Book Now
+            </button>
+            <button
+              class="border border-secondary/30 px-10 py-5 rounded-xl font-headline font-bold text-lg text-secondary hover:bg-secondary/10 transition-all duration-500"
+            >
+              View Rooms
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- About Us Section -->
+      <section class="py-32 px-6 md:px-24 bg-surface">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+          <div class="relative">
+            <img
+              class="w-full aspect-[4/5] object-cover rounded-sm shadow-2xl"
+              data-alt="minimalist luxury hotel room interior with high-end designer furniture soft evening lighting and architectural shadow play"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUVka__QsvCFk8NoM0FDaR290N9tjgwrpoPaeWHfQ4JQEDb5BoNXuU8VkUQw_dnI8RGoHShie4sj49gHnA5tSX1hDS_7jnJcSg2P2egrS1D9Uv8sq8P68jST-yWPyhzzTgOylozPblWw2iJec9W4IWTi88sq4eY8XlrpbrZKaAIXa3e3aIMgjIyO9rQN0twLh7zbAi3P-tAPac2LSniX47dBkNZMsVBMv7eVSAi-LdZKUH0lcilJIEkPIDqpR6jZCK2Cdfh5qMnA"
+            />
+            <div
+              class="absolute -bottom-10 -right-10 hidden lg:block w-64 h-80 bg-surface-container-high p-8"
+            >
+              <span
+                class="material-symbols-outlined text-primary text-4xl mb-4"
+                data-icon="solar_power"
+                >solar_power</span
+              >
+              <h4 class="font-headline text-white text-xl mb-2">
+                Sustainable Energy
+              </h4>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Full solar integration ensuring your stay never goes dark.
+              </p>
+            </div>
+          </div>
+          <div class="space-y-8">
+            <span
+              class="font-label text-xs uppercase tracking-widest text-primary"
+              >Our Mission</span
+            >
+            <h2 class="text-4xl md:text-5xl font-headline font-bold text-white">
+              The Art of Quiet Reliability
+            </h2>
+            <p class="text-body-lg text-gray-400 leading-relaxed">
+              At YSD Hotel, we believe luxury isn't just about marble floors or
+              high ceilings—it's about peace of mind. We have curated an
+              environment where modern convenience meets sustainable innovation.
+              Our mission is to provide a seamless experience where comfort is
+              guaranteed, and reliability is built into our very foundations.
+            </p>
+            <p class="text-body-lg text-gray-400 leading-relaxed">
+              From our solar-backed 24/7 power grid to our artisanal restaurant,
+              every detail is managed by a dedicated team of curators focused on
+              your well-being.
+            </p>
+            <div class="pt-8 flex items-center gap-6">
+              <div class="text-center">
+                <div class="text-3xl font-headline font-black text-white">
+                  24/7
+                </div>
+                <div
+                  class="text-[10px] font-label uppercase tracking-widest text-primary"
+                >
+                  Power
+                </div>
+              </div>
+              <div class="w-[1px] h-10 bg-outline-variant/30"></div>
+              <div class="text-center">
+                <div class="text-3xl font-headline font-black text-white">
+                  100%
+                </div>
+                <div
+                  class="text-[10px] font-label uppercase tracking-widest text-primary"
+                >
+                  Solar
+                </div>
+              </div>
+              <div class="w-[1px] h-10 bg-outline-variant/30"></div>
+              <div class="text-center">
+                <div class="text-3xl font-headline font-black text-white">
+                  RARE
+                </div>
+                <div
+                  class="text-[10px] font-label uppercase tracking-widest text-primary"
+                >
+                  Luxury
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Highlights/Services Section (Bento Grid) -->
+      <section class="py-32 px-6 md:px-24 bg-surface-container-low">
+        <div class="mb-16">
+          <span
+            class="font-label text-xs uppercase tracking-widest text-primary"
+            >Amenities</span
+          >
+          <h2
+            class="text-4xl md:text-5xl font-headline font-bold text-white mt-4"
+          >
+            Curated Experiences
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+          <!-- Power Highlight - Large Feature -->
+          <div
+            class="md:col-span-8 bg-surface-container-high rounded-sm overflow-hidden group cursor-pointer"
+          >
+            <div class="relative h-80">
+              <img
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                data-alt="night view of a modern hotel lobby with perfectly balanced warm lighting and glowing architectural features"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ3OTRGUkWMZt1gDEdz1XW-CiMCDM6hT1-XrtiF9RsaDssQ0i3ykbB91gjBhsW_S6_s5fp9RguzuUMUoRE8sCn_HZeY7qSaTkTy2C0TBTcxOoqBi95DHp0UF0v7cbi-5wsKOcxOLvwg1F1o8lDicFwxDWUWer4aXqODiFaqVky4M65bqZAdrXZ-ryGvHTPkMf-JSJEZN3XWbpvSeAkBiFlceylUfOipO1wg9zVv8kdj-txpku_P1G2EEl9GfZW7xaPn6C-Fy6BmQ"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+              ></div>
+              <div class="absolute bottom-8 left-8">
+                <div class="flex items-center gap-2 mb-2">
+                  <span
+                    class="bg-primary-container text-white text-[10px] px-3 py-1 rounded-full uppercase font-bold tracking-widest"
+                    >Premium Feature</span
+                  >
+                </div>
+                <h3 class="text-3xl font-headline text-white font-bold">
+                  24/7 Uninterrupted Power
+                </h3>
+              </div>
+            </div>
+            <div class="p-8">
+              <p class="text-gray-400 mb-6">
+                Our advanced solar-battery hybrid system ensures you stay
+                connected and comfortable regardless of the city grid. Work,
+                rest, and play without a single flicker.
+              </p>
+              <a
+                class="inline-flex items-center gap-2 text-primary font-bold uppercase text-xs tracking-widest group"
+                href="#"
+              >
+                Learn More
+                <span
+                  class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform"
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+          </div>
+          <!-- Accommodation -->
+          <div
+            class="md:col-span-4 bg-surface-container-high rounded-sm p-8 flex flex-col justify-between group hover:bg-surface-container-highest transition-colors duration-400"
+          >
+            <div>
+              <span
+                class="material-symbols-outlined text-primary text-4xl mb-6"
+                data-icon="bed"
+                >bed</span
+              >
+              <h3 class="text-2xl font-headline text-white font-bold mb-4">
+                Accommodation
+              </h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Thoughtfully designed suites with soundproofing and luxury
+                linens for the ultimate rest.
+              </p>
+            </div>
+            <a
+              class="mt-8 inline-flex items-center gap-2 text-secondary font-bold uppercase text-xs tracking-widest"
+              href="#"
+            >
+              Learn More
+              <span class="material-symbols-outlined text-sm"
+                >arrow_forward</span
+              >
+            </a>
+          </div>
+          <!-- Restaurant -->
+          <div
+            class="md:col-span-4 bg-surface-container-high rounded-sm overflow-hidden group"
+          >
+            <img
+              class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"
+              data-alt="upscale moody restaurant setting with candle light on dark wood tables and designer tableware"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb64hmvHowGxHXhKtE6PFB_v_PVycWIq--i3xdGoLyHwMmAPZ1XI4PxZidbQQwzGZuUyU3DOSuIZlirwzjjWXbpN7d_YK68iMZtBnfqhE0PKdqAAy5P6M_MNYDI3o0qiLw8d0TSXQ6sdPNLXPTGSFVcaTGaahmd4iMVvcpqWqS5OOAGLJJWMf0kCxpqsH6l9v7aXmyTXhHtWPcGhbx3LWAx8JlAa-kenv71AcfdtFfcW8Xf0CFj6rkQKh3HOcuMmC-k6EqOSz7rw"
+            />
+            <div class="p-8">
+              <h3 class="text-2xl font-headline text-white font-bold mb-4">
+                Restaurant
+              </h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Modern farm-to-table cuisine prepared by world-class chefs.
+              </p>
+              <a
+                class="mt-6 inline-flex items-center gap-2 text-secondary font-bold uppercase text-xs tracking-widest"
+                href="#"
+              >
+                Learn More
+                <span class="material-symbols-outlined text-sm"
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+          </div>
+          <!-- Lounge -->
+          <div
+            class="md:col-span-4 bg-surface-container-high rounded-sm p-8 flex flex-col justify-between group"
+          >
+            <div>
+              <span
+                class="material-symbols-outlined text-primary text-4xl mb-6"
+                data-icon="local_bar"
+                >local_bar</span
+              >
+              <h3 class="text-2xl font-headline text-white font-bold mb-4">
+                Lounge
+              </h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                A curated selection of spirits and a quiet atmosphere for
+                sophisticated relaxation.
+              </p>
+            </div>
+            <a
+              class="mt-8 inline-flex items-center gap-2 text-secondary font-bold uppercase text-xs tracking-widest"
+              href="#"
+            >
+              Learn More
+              <span class="material-symbols-outlined text-sm"
+                >arrow_forward</span
+              >
+            </a>
+          </div>
+          <!-- Laundry -->
+          <div
+            class="md:col-span-4 bg-surface-container-high rounded-sm p-8 flex flex-col justify-between group"
+          >
+            <div>
+              <span
+                class="material-symbols-outlined text-primary text-4xl mb-6"
+                data-icon="local_laundry_service"
+                >local_laundry_service</span
+              >
+              <h3 class="text-2xl font-headline text-white font-bold mb-4">
+                Laundry
+              </h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Professional valet services with same-day delivery for the busy
+                traveler.
+              </p>
+            </div>
+            <a
+              class="mt-8 inline-flex items-center gap-2 text-secondary font-bold uppercase text-xs tracking-widest"
+              href="#"
+            >
+              Learn More
+              <span class="material-symbols-outlined text-sm"
+                >arrow_forward</span
+              >
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- Testimonials -->
+      <section class="py-32 px-6 md:px-24 bg-surface overflow-hidden relative">
+        <div class="max-w-4xl mx-auto text-center mb-20">
+          <span
+            class="font-label text-xs uppercase tracking-widest text-primary"
+            >Guest Stories</span
+          >
+          <h2 class="text-4xl font-headline font-bold text-white mt-4 italic">
+            "An oasis of reliability in the city."
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-surface-container-low p-10 relative">
+            <span
+              class="text-6xl font-headline text-primary-container/20 absolute top-4 left-4"
+              >“</span
+            >
+            <p class="text-gray-300 italic mb-8 relative z-10">
+              The 24/7 power was a lifesaver for my business trip. I never had
+              to worry about my devices or AC cutouts.
+            </p>
+            <div class="flex items-center gap-4">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container-highest"
+              ></div>
+              <div>
+                <div class="text-white font-bold text-sm">Sarah Jenkins</div>
+                <div
+                  class="text-[10px] text-gray-500 uppercase tracking-widest"
+                >
+                  Executive Traveler
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-surface-container-high p-10 relative -mt-4 md:mt-8">
+            <span
+              class="text-6xl font-headline text-primary-container/20 absolute top-4 left-4"
+              >“</span
+            >
+            <p class="text-gray-300 italic mb-8 relative z-10">
+              The attention to detail in the rooms is phenomenal. It's the most
+              quiet and comfortable sleep I've had in years.
+            </p>
+            <div class="flex items-center gap-4">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container-highest"
+              ></div>
+              <div>
+                <div class="text-white font-bold text-sm">Marcus Thorne</div>
+                <div
+                  class="text-[10px] text-gray-500 uppercase tracking-widest"
+                >
+                  Boutique Guest
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-surface-container-low p-10 relative">
+            <span
+              class="text-6xl font-headline text-primary-container/20 absolute top-4 left-4"
+              >“</span
+            >
+            <p class="text-gray-300 italic mb-8 relative z-10">
+              A truly sustainable luxury experience. You can tell they care
+              about their impact as much as their guests.
+            </p>
+            <div class="flex items-center gap-4">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container-highest"
+              ></div>
+              <div>
+                <div class="text-white font-bold text-sm">Elena Rodriguez</div>
+                <div
+                  class="text-[10px] text-gray-500 uppercase tracking-widest"
+                >
+                  Travel Blogger
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-[#0E0E0E] w-full py-16 px-6 md:px-12 tonal-shift-from-surface"
+    >
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+        <div class="space-y-6">
+          <div
+            class="font-['Noto_Serif'] text-lg text-[#D32F2F] font-black uppercase tracking-widest"
+          >
+            YSD Hotel
+          </div>
+          <p class="text-gray-500 font-['Inter'] leading-relaxed text-sm">
+            Redefining luxury through reliability and sustainable comfort. 24/7
+            power, premium amenities, and the modern touch.
+          </p>
+          <div class="flex gap-4">
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined text-sm" data-icon="share"
+                >share</span
+              ></a
+            >
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined text-sm" data-icon="mail"
+                >mail</span
+              ></a
+            >
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span
+                class="material-symbols-outlined text-sm"
+                data-icon="public"
+                >public</span
+              ></a
+            >
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Navigation</h4>
+          <ul class="space-y-3 font-['Inter'] text-sm">
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Rooms</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Restaurant</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >About</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Company</h4>
+          <ul class="space-y-3 font-['Inter'] text-sm">
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Privacy Policy</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Terms of Service</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Sustainability</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Careers</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Contact</h4>
+          <div class="space-y-4 font-['Inter'] text-sm text-gray-500">
+            <div class="flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="location_on"
+                >location_on</span
+              >
+              <span>Tipper Road, Nsukara, Uyo, Akwa Ibom State</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="call"
+                >call</span
+              >
+              <span>+234 800 YSD HOTEL</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="bolt"
+                >bolt</span
+              >
+              <span>24/7 Guaranteed Power</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-16 pt-8 border-t border-outline-variant/10 text-center">
+        <p class="text-gray-500 text-xs font-['Inter']">
+          © 2024 YSD Hotel. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+  <script src="src/app.js"></script>
+</html>

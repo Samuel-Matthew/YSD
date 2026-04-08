@@ -1,0 +1,545 @@
+<!-- Restaurant -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Dining Experience | YSD Hotel</title>
+    <link rel="stylesheet" href="src/output.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-background text-on-surface antialiased">
+    <!-- TopAppBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#131313]/70 backdrop-blur-md shadow-[0_40px_40px_0_rgba(147,0,16,0.05)]"
+    >
+      <div
+        class="flex justify-between items-center px-12 py-6 w-full max-w-full"
+      >
+        <div
+          class="text-2xl font-['Noto_Serif'] font-black uppercase tracking-widest text-white"
+        >
+          YSD Hotel
+        </div>
+        <div
+          class="hidden md:flex items-center space-x-8 font-['Noto_Serif'] font-bold tracking-tight"
+        >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="rooms.html"
+            >Rooms</a
+          >
+          <a class="text-[#D32F2F] border-b-2 border-[#D32F2F] pb-1" href="restaurant.html"
+            >Restaurant</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="lounge.html"
+            >Lounge</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="about.html"
+            >About</a
+          >
+          <a
+            class="text-gray-300 hover:text-white transition-colors duration-400"
+            href="contact.html"
+            >Contact</a
+          >
+        </div>
+        <button
+          class="editorial-gradient text-on-primary-fixed font-bold px-8 py-3 rounded-xl scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:opacity-90"
+        >
+          Book Now
+        </button>
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <header
+      class="relative h-screen flex items-center justify-center overflow-hidden"
+    >
+      <div class="absolute inset-0 z-0">
+        <img
+          alt="Restaurant interior"
+          class="w-full h-full object-cover brightness-50 scale-105"
+          data-alt="Luxurious dark-themed restaurant interior with candle lighting, white tablecloths, and sophisticated architectural details at night"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvCyewaOZ4_uxaLYdfk-9GsSNfpsV1QBlh2lGRU_gBmAWndOilL5IbM_DDbmeJchcxzzT8_JXibHZJUxItL01-hHHMgxcWL2fHnIKFwRmA3kjhWi2OClS-uS2Pfur6Kk7zmnC_zvmwdF5a-RV1d9zVHWYwguJ6l9BHv5a-LKXw7Z_zHStFUXM8l4XFXHihxmLdHl6YlwpqCdZK_jBFHLeAHj_xGSy8cwsZ6LUBvGgiB3U5_AG5H_75MDGwxxxLsSlVr6ksZRv9wA"
+        />
+      </div>
+      <div class="relative z-10 text-center max-w-4xl px-6">
+        <span
+          class="text-primary tracking-[0.2em] uppercase text-xs font-bold mb-4 block"
+          >Gourmet Destination</span
+        >
+        <h1
+          class="text-6xl md:text-8xl font-black text-white leading-tight mb-8 tracking-tighter"
+        >
+          The Dining Experience
+        </h1>
+        <p
+          class="text-xl text-gray-300 font-light max-w-2xl mx-auto leading-relaxed"
+        >
+          A curated journey through seasonal flavors, where modern precision
+          meets culinary heritage in an atmosphere of quiet luxury.
+        </p>
+      </div>
+      <div
+        class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+      >
+        <span class="text-xs uppercase tracking-widest text-gray-500"
+          >Scroll to Explore</span
+        >
+        <span class="material-symbols-outlined text-primary animate-bounce"
+          >expand_more</span
+        >
+      </div>
+    </header>
+    <!-- Feature Section: The Curator's Choice -->
+    <section class="py-32 px-12 bg-background overflow-hidden">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-center"
+      >
+        <div class="relative">
+          <div
+            class="aspect-[4/5] bg-surface-container-low overflow-hidden rounded-lg shadow-2xl"
+          >
+            <img
+              alt="Chef's signature dish"
+              class="w-full h-full object-cover hover:scale-110 transition-transform duration-[2000ms]"
+              data-alt="Close-up of a high-end gourmet seafood dish with delicate garnishes and vibrant colors on a dark artisanal ceramic plate"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkIgOPxLtxJyy20qRMzS2wrYW3lc9LRrTIwNNWeH80IzvnSfeKvuU031ghAXvcnLQ7S9BAA1bhzoDUwhXKP4ZRsp5vO4M6vrt4Kizyjbfx14cP828PA5ihymRV7lBIhKld6Tj9p3T0zyIjVHs-I_VCvPnWnRp0HQoeeTtWJdOAg2vEFTukCim6_eKhC-rBCUweh2sEbjTzca60bq-d9NbNI2e_wLXtXpHyjp-4s4AQWxlqO97_U4stHd6drOCdcPr85dAW4xYV-Q"
+            />
+          </div>
+          <div
+            class="absolute -bottom-12 -right-12 p-12 bg-primary-container/90 backdrop-blur-xl rounded-xl hidden md:block max-w-xs shadow-2xl"
+          >
+            <h3 class="text-white text-2xl font-bold mb-2">
+              The Signature Series
+            </h3>
+            <p class="text-white/80 text-sm leading-relaxed">
+              Daily creations by Executive Chef Marcus Vane, sourcing only from
+              our private coastal estate.
+            </p>
+          </div>
+        </div>
+        <div class="space-y-8">
+          <span
+            class="text-primary font-label text-xs uppercase tracking-[0.2em] font-bold"
+            >Chef's Featured Selection</span
+          >
+          <h2 class="text-5xl md:text-6xl text-white leading-tight font-black">
+            Crafted with Intentionality
+          </h2>
+          <p
+            class="text-body-lg text-on-surface-variant leading-relaxed text-lg"
+          >
+            We believe in the "Modern Curator" philosophy. Our menu doesn't
+            overwhelm with volume; it inspires with selection. Each dish is a
+            story of origin, technique, and seasonal peak.
+          </p>
+          <div
+            class="grid grid-cols-2 gap-8 pt-8 border-t border-outline-variant/20"
+          >
+            <div>
+              <span class="text-3xl text-white serif italic block mb-2"
+                >100%</span
+              >
+              <p class="text-xs text-gray-500 uppercase tracking-widest">
+                Organic Sourcing
+              </p>
+            </div>
+            <div>
+              <span class="text-3xl text-white serif italic block mb-2"
+                >24h</span
+              >
+              <p class="text-xs text-gray-500 uppercase tracking-widest">
+                In-Room Delivery
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Service Mode Selector -->
+    <section class="pb-24 px-12 bg-background">
+      <div
+        class="max-w-7xl mx-auto bg-surface-container-high p-4 rounded-full flex flex-wrap justify-center gap-4 max-w-2xl shadow-2xl border border-outline-variant/10"
+      >
+        <button
+          class="px-8 py-3 rounded-full bg-primary-container text-white font-bold transition-all duration-400"
+        >
+          Dine-In Reservations
+        </button>
+        <button
+          class="px-8 py-3 rounded-full text-on-surface-variant hover:bg-surface-container-highest transition-all duration-400"
+        >
+          Room Service Ordering
+        </button>
+      </div>
+    </section>
+    <!-- Menu Section -->
+    <section class="py-24 px-12 bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8"
+        >
+          <div class="max-w-xl">
+            <span
+              class="text-secondary font-label text-xs uppercase tracking-[0.2em] font-bold"
+              >The Library of Flavors</span
+            >
+            <h2 class="text-5xl text-white font-black mt-4">
+              Seasonal Curations
+            </h2>
+          </div>
+          <div class="flex gap-12 font-['Noto_Serif'] text-lg">
+            <a
+              class="text-primary border-b border-primary pb-2"
+              href="#breakfast"
+              >Breakfast</a
+            >
+            <a
+              class="text-gray-500 hover:text-white transition-colors"
+              href="#lunch"
+              >Lunch</a
+            >
+            <a
+              class="text-gray-500 hover:text-white transition-colors"
+              href="#dinner"
+              >Dinner</a
+            >
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16"
+          id="breakfast"
+        >
+          <!-- Menu Item 1 -->
+          <div class="group">
+            <div
+              class="mb-6 overflow-hidden rounded-lg bg-surface-container-low aspect-square"
+            >
+              <img
+                alt="Artisan Breakfast"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                data-alt="Overhead shot of an elegant breakfast spread with soft poached eggs, avocado, and artisanal sourdough on dark table"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFcu-p7PpfvzmJ5fKYDACm_7N8boiXPp6rBcFjy3LSV0O6ORga_9--mJr_uAqvgu_LGuwRimL0Id3OEuquSEaVH9p1fRWNoLaP_4Q74Wdj9GCaHUW6Y7uTwgvepuk3Q9A5H44AzL5Boc8uernUUFLZGAKcNGMRYmguO0GQzKtZ_dryJoN-__5KJZeHFGj5LBmHjTHygC40kBdihPDewzD-k586-Z8GLjvGcfR7YjcY7sCPx9cr-6yAhuHf97YhgWVoj-HPc-TqcQ"
+              />
+            </div>
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-xl text-white font-bold">Truffle Cloud Eggs</h4>
+              <span class="text-primary serif font-bold">$32</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed italic mb-4">
+              Whipped organic whites, shaved black truffle, aged parmesan,
+              served on toasted brioche.
+            </p>
+            <div class="flex gap-2">
+              <span
+                class="px-2 py-1 bg-tertiary/10 text-tertiary text-[10px] uppercase tracking-widest rounded border border-tertiary/20"
+                >Signature</span
+              >
+              <span
+                class="px-2 py-1 bg-green-900/10 text-green-400 text-[10px] uppercase tracking-widest rounded border border-green-900/20"
+                >Eco-Friendly</span
+              >
+            </div>
+          </div>
+          <!-- Menu Item 2 -->
+          <div class="group">
+            <div
+              class="mb-6 overflow-hidden rounded-lg bg-surface-container-low aspect-square"
+            >
+              <img
+                alt="Yogurt Bowl"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                data-alt="Detailed close-up of a minimalist yogurt bowl with fresh wild berries and honey drizzle in a stone bowl"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEYUClBpwEi8k4nnQ5-dTo_h791RwSwsWtB0AO30Zu2caNR9GR4NWeXYUzz6_xmUm3luzgd8Q4Wvd6LmR7d8GnHP-gj1UJ4OMNVB4Vr4mt3Jgt2zRMlDGTxbNXQagVL3DX9Ye6RjqqjiZav4PquMUFJF7uqDLUbvL8ce-Ugq_XDwWeDB_Sm833ZgSFq9MN34iqOmw6l9rjEtjp01gEHvGBTgk6jY7KejGu5EsXEgFWGNsG7UCgc3eB9Zyy2-FaT9KbsyJptEuyfw"
+              />
+            </div>
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-xl text-white font-bold">Wild Berry Parfait</h4>
+              <span class="text-primary serif font-bold">$24</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed italic mb-4">
+              Hand-gathered mountain berries, Greek sheep's milk yogurt,
+              artisanal lavender honey.
+            </p>
+          </div>
+          <!-- Menu Item 3 -->
+          <div class="group">
+            <div
+              class="mb-6 overflow-hidden rounded-lg bg-surface-container-low aspect-square"
+            >
+              <img
+                alt="Benedict"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                data-alt="Gourmet Eggs Benedict with vibrant hollandaise sauce on a dark modern plate with micro-greens"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL5hBClX8YKGzKlC1_4Ww9oAPpR_o_gWhgyWJeFzzPL_ihjWnC-Ecb3bQw3h7h4_eQve-1UWBWqrKzKobvfPgL8CIhM3v09zKWtMgWRn6SLP1-FeWqI2xbhOeXQhlhfVXUOuU8erNbB_5ycdSvyUb0rLav_A6KWvZkDYsz3hxXb0lpqfb05EB6Qy_r2hXFLCfNc2i3w6lVYn171KQ9q8jmHVIjHXV213MQy8Q0MJh91Xo3E1sCvqjUW1vwXbCVJkMhJl1GcPX-bQ"
+              />
+            </div>
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-xl text-white font-bold">Heritage Benedict</h4>
+              <span class="text-primary serif font-bold">$28</span>
+            </div>
+            <p class="text-sm text-gray-500 leading-relaxed italic mb-4">
+              Smoked wild salmon, heritage breed eggs, citrus-infused
+              hollandaise on a rye muffin.
+            </p>
+          </div>
+        </div>
+        <!-- Bento Grid Featured Section -->
+        <div
+          class="mt-32 grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]"
+        >
+          <div
+            class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-xl"
+          >
+            <img
+              alt="Steak"
+              class="w-full h-full object-cover transition-transform duration-[3000ms] group-hover:scale-110"
+              data-alt="Prime dry-aged steak being sliced on a dark wooden board with dramatic spotlighting and rising steam"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjxldeSctuyYS5jZd3xNJAAdUcqO0Px5sSW8-nor5XCABDiHAdSw4wJG7GrJ9U3Je-rlej5KJBOK3dP5LhAXjYr4MK60qIjb-gIivm5pPo131v4Ca9wo0U95bvONyxToTEeH059FNvyRHDSLL6vedhik3TXwCnjWzNhVrKt_gjuEtn6s-qwDHNh2xRgg6jVXYmB8T5mmr3u6iFhCt4TwlMXxNqiGJIevZ7esUgD6gTS86s8SEK07GxzuP-9_32fITfTSCkaoFTJA"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-12"
+            >
+              <span
+                class="text-secondary uppercase text-xs tracking-widest font-bold mb-4"
+                >The Evening Highlight</span
+              >
+              <h3 class="text-4xl text-white font-black mb-4">
+                Dry-Aged Wagyu
+              </h3>
+              <p class="text-gray-300 max-w-md">
+                Our signature 45-day aged beef, flame-seared and finished with
+                smoked sea salt and rosemary butter.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-high p-8 flex flex-col justify-between rounded-xl"
+          >
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >local_bar</span
+            >
+            <div>
+              <h4 class="text-xl text-white font-bold mb-2">
+                The Reserve Cellar
+              </h4>
+              <p class="text-sm text-gray-400">
+                Over 400 labels curated by our master sommelier from the world's
+                most exclusive vineyards.
+              </p>
+            </div>
+          </div>
+          <div class="relative group overflow-hidden rounded-xl">
+            <img
+              alt="Dessert"
+              class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+              data-alt="Deconstructed dark chocolate dessert with gold leaf accents on a matte black plate"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuACV6Ut9gN_8fdKr1cmmwxPRGzvBkh6xBWPonyGovtYTxJGaE5ThVlG5BVYTMuxafjvTC5wuH5aku6lNXDcODBarYYmSggNgdsrWapXkD7V78lTB3ehiVAJr0Q3mVSluVbh2FiesD6F38k13983ZqP_jlF8AtzttL5q290nSdtaeob04amD4ncfDH0EX63blHSfbZ4ED6W-TjGNFzXrNKvSNCnnejaROdDX0rErtravad39je3Uh8PL_ncf6d4L5WfgG9GGvsHuBA"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-500 flex items-center justify-center"
+            >
+              <span
+                class="text-white font-bold uppercase tracking-widest border border-white/40 px-6 py-2 backdrop-blur-sm"
+                >View Desserts</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- In-Room Dining CTA -->
+    <section class="py-32 bg-background relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-1/2 h-full opacity-10">
+        <span
+          class="text-[20rem] font-black text-white/10 select-none pointer-events-none serif -mr-32 -mt-32 block"
+          >LUXE</span
+        >
+      </div>
+      <div class="max-w-5xl mx-auto px-12 relative z-10 text-center">
+        <h2 class="text-5xl md:text-7xl font-black text-white mb-12">
+          Sanctuary Dining
+        </h2>
+        <p class="text-xl text-gray-400 mb-12 leading-relaxed">
+          Experience the same Michelin-standard quality within the privacy of
+          your suite. Our Room Service reimagines the traditional tray as a full
+          table service, complete with linen and floral arrangements.
+        </p>
+        <div class="flex flex-col md:flex-row gap-6 justify-center">
+          <button
+            class="editorial-gradient text-on-primary-fixed font-bold px-12 py-5 rounded-xl text-lg shadow-2xl"
+          >
+            Digital Menu Order
+          </button>
+          <button
+            class="border border-outline text-white hover:bg-white/5 transition-colors px-12 py-5 rounded-xl text-lg"
+          >
+            Call Concierge
+          </button>
+        </div>
+      </div>
+    </section>
+  <!-- Footer -->
+    <footer
+      class="bg-[#0E0E0E] w-full py-16 px-6 md:px-12 tonal-shift-from-surface"
+    >
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+        <div class="space-y-6">
+          <div
+            class="font-['Noto_Serif'] text-lg text-[#D32F2F] font-black uppercase tracking-widest"
+          >
+            YSD Hotel
+          </div>
+          <p class="text-gray-500 font-['Inter'] leading-relaxed text-sm">
+            Redefining luxury through reliability and sustainable comfort. 24/7
+            power, premium amenities, and the modern touch.
+          </p>
+          <div class="flex gap-4">
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined text-sm" data-icon="share"
+                >share</span
+              ></a
+            >
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined text-sm" data-icon="mail"
+                >mail</span
+              ></a
+            >
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span
+                class="material-symbols-outlined text-sm"
+                data-icon="public"
+                >public</span
+              ></a
+            >
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Navigation</h4>
+          <ul class="space-y-3 font-['Inter'] text-sm">
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Rooms</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Restaurant</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >About</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Company</h4>
+          <ul class="space-y-3 font-['Inter'] text-sm">
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Privacy Policy</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Terms of Service</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Sustainability</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Careers</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Contact</h4>
+          <div class="space-y-4 font-['Inter'] text-sm text-gray-500">
+            <div class="flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="location_on"
+                >location_on</span
+              >
+              <span>Tipper Road, Nsukara, Uyo, Akwa Ibom State</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="call"
+                >call</span
+              >
+              <span>+234 800 YSD HOTEL</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="bolt"
+                >bolt</span
+              >
+              <span>24/7 Guaranteed Power</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-16 pt-8 border-t border-outline-variant/10 text-center">
+        <p class="text-gray-500 text-xs font-['Inter']">
+          © 2024 YSD Hotel. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+  <script src="src/app.js"></script>
+</html>

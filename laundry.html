@@ -1,0 +1,506 @@
+<!-- Laundry Services -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link rel="stylesheet" href="src/output.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Inter:wght@300;400;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-background text-on-background font-body selection:bg-primary-container selection:text-white"
+  >
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#131313]/70 backdrop-blur-md editorial-shadow flex justify-between items-center px-12 py-6"
+    >
+      <div
+        class="text-2xl font-headline font-black uppercase tracking-widest text-white"
+      >
+        YSD Hotel
+      </div>
+      <div class="hidden md:flex gap-8 items-center">
+        <a
+          class="font-headline font-bold tracking-tight text-gray-300 hover:text-white transition-colors duration-400"
+          href="index.html"
+          >Home</a
+        >
+        <a
+          class="font-headline font-bold tracking-tight text-gray-300 hover:text-white transition-colors duration-400"
+          href="rooms.html"
+          >Rooms</a
+        >
+        <a
+          class="font-headline font-bold tracking-tight text-gray-300 hover:text-white transition-colors duration-400"
+          href="restaurant.html"
+          >Restaurant</a
+        >
+        <a
+          class="font-headline font-bold tracking-tight text-gray-300 hover:text-white transition-colors duration-400"
+          href="lounge.html"
+          >Lounge</a
+        >
+        <a
+          class="font-headline font-bold tracking-tight text-gray-300 hover:text-white transition-colors duration-400"
+          href="about.html"
+          >About</a
+        >
+        <a
+          class="font-headline font-bold tracking-tight text-gray-300 hover:text-white transition-colors duration-400"
+          href="contact.html"
+          >Contact</a
+        >
+      </div>
+      <button
+        class="signature-gradient text-on-primary-container px-6 py-2 rounded-xl font-bold transition-transform active:scale-95 duration-200"
+      >
+        Book Now
+      </button>
+    </nav>
+    <main class="pt-32 pb-24">
+      <!-- Hero Section -->
+      <header
+        class="px-12 mb-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"
+      >
+        <div class="lg:col-span-7">
+          <span class="font-label text-primary tracking-[0.2em] mb-4 block"
+            >EXCEPTIONAL CARE</span
+          >
+          <h1
+            class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-none mb-8"
+          >
+            Premium Laundry Services
+          </h1>
+          <p class="text-on-surface-variant text-lg max-w-xl leading-relaxed">
+            Entrust your finest garments to our master curators. We combine
+            traditional techniques with modern precision to ensure every fiber
+            is treated with the respect it deserves.
+          </p>
+          <div class="mt-12">
+            <button
+              class="signature-gradient text-white px-10 py-5 rounded-xl font-bold text-lg inline-flex items-center gap-3 active:scale-95 transition-transform"
+            >
+              Request Laundry Service
+              <span class="material-symbols-outlined" data-icon="dry_cleaning"
+                >dry_cleaning</span
+              >
+            </button>
+          </div>
+        </div>
+        <div class="lg:col-span-5 relative">
+          <div
+            class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low"
+          >
+            <img
+              alt="Luxury laundry service"
+              class="w-full h-full object-cover opacity-80 mix-blend-luminosity hover:mix-blend-normal transition-all duration-700"
+              data-alt="Close-up of crisply folded white linen shirts on a minimalist dark wood surface with soft cinematic side lighting"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUyTi0Kihyv2ZLIkiBH4snsIj9aGSEvcUqPvFYCycT7dQ1hTCZ2aoZ00jsAFOjyCQX-2ZuO7VDJDfqYt1OaW0uYRoZAdZ4XjdHwFZ6tQj7DDnb7JV7nHazbGcZ7TdRIeX9bHNv0tbdXnjO97FZItUf8wMDaX2OMvE_YO4Lo-h-PRkdZrc_IS_Lw72poAIWcpFJ3Jk4SupD45F7XgfuZYSIz-o3OT45dCrE0A2pkj3Pq-qDQdhTnSlz49I71X-1u9BlYVmGeF8X7g"
+            />
+          </div>
+          <div
+            class="absolute -bottom-6 -left-6 bg-primary-container p-8 rounded-lg hidden md:block"
+          >
+            <span class="font-headline text-4xl block text-white">24h</span>
+            <span
+              class="font-label text-xs text-white/80 tracking-widest uppercase"
+              >Fast Turnaround</span
+            >
+          </div>
+        </div>
+      </header>
+      <!-- Services Breakdown Bento Grid -->
+      <section class="px-12 mb-32">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <!-- Washing -->
+          <div
+            class="md:col-span-2 bg-surface-container-low p-10 rounded-xl flex flex-col justify-between min-h-[300px] border border-white/5"
+          >
+            <span
+              class="material-symbols-outlined text-primary text-4xl"
+              data-icon="local_laundry_service"
+              >local_laundry_service</span
+            >
+            <div>
+              <h3 class="font-headline text-3xl font-bold mb-4">
+                Professional Washing
+              </h3>
+              <p class="text-on-surface-variant leading-relaxed">
+                Sustainable detergents and temperature-controlled cycles for
+                everyday luxury essentials.
+              </p>
+            </div>
+          </div>
+          <!-- Ironing -->
+          <div
+            class="bg-surface-container-high p-10 rounded-xl flex flex-col justify-between min-h-[300px]"
+          >
+            <span
+              class="material-symbols-outlined text-secondary text-4xl"
+              data-icon="iron"
+              >iron</span
+            >
+            <div>
+              <h4 class="font-headline text-2xl font-bold mb-4">
+                Precision Ironing
+              </h4>
+              <p class="text-on-surface-variant text-sm">
+                Sharp creases and smooth finishes for that impeccable boardroom
+                presence.
+              </p>
+            </div>
+          </div>
+          <!-- Dry Cleaning -->
+          <div
+            class="bg-surface-container-highest p-10 rounded-xl flex flex-col justify-between min-h-[300px]"
+          >
+            <span
+              class="material-symbols-outlined text-tertiary text-4xl"
+              data-icon="checkroom"
+              >checkroom</span
+            >
+            <div>
+              <h4 class="font-headline text-2xl font-bold mb-4">
+                Dry Cleaning
+              </h4>
+              <p class="text-on-surface-variant text-sm">
+                Specialized care for delicate silks, wools, and tailored evening
+                wear.
+              </p>
+            </div>
+          </div>
+          <!-- Express Service -->
+          <div
+            class="md:col-span-4 bg-surface-container-lowest border-2 border-primary/20 p-12 rounded-xl flex flex-col md:flex-row items-center gap-8"
+          >
+            <div class="flex-1">
+              <h3 class="font-headline text-4xl font-bold mb-4 text-primary">
+                Express Service
+              </h3>
+              <p class="text-on-surface-variant text-lg">
+                In a rush? Our 4-hour express turnaround ensures you are ready
+                for any impromptu event. Available for select items until 2:00
+                PM daily.
+              </p>
+            </div>
+            <div class="text-right">
+              <span class="font-label text-primary-fixed-dim block mb-2"
+                >+50% SURCHARGE</span
+              >
+              <div
+                class="material-symbols-outlined text-6xl text-primary-container"
+                data-icon="bolt"
+              >
+                bolt
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Pricing Section -->
+      <section class="bg-surface-container-low py-24 px-12">
+        <div class="max-w-5xl mx-auto">
+          <div class="text-center mb-16">
+            <span class="font-label text-secondary tracking-widest"
+              >TRANSPARENT VALET PRICING</span
+            >
+            <h2 class="font-headline text-5xl font-bold mt-4">Service Menu</h2>
+          </div>
+          <div class="space-y-4">
+            <!-- Pricing Row -->
+            <div
+              class="group flex justify-between items-end pb-4 border-b border-white/5 hover:border-primary/30 transition-colors duration-500"
+            >
+              <div>
+                <h5
+                  class="font-headline text-2xl font-bold group-hover:text-primary transition-colors"
+                >
+                  Dress Shirt
+                </h5>
+                <p
+                  class="text-on-surface-variant text-sm uppercase tracking-widest font-label mt-1"
+                >
+                  Laundered &amp; Pressed
+                </p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="text-primary-fixed-dim font-headline text-2xl"
+                  >$12</span
+                >
+                <span
+                  class="material-symbols-outlined text-on-surface-variant/30 text-sm"
+                  data-icon="add_circle"
+                  >add_circle</span
+                >
+              </div>
+            </div>
+            <div
+              class="group flex justify-between items-end pb-4 border-b border-white/5 hover:border-primary/30 transition-colors duration-500"
+            >
+              <div>
+                <h5
+                  class="font-headline text-2xl font-bold group-hover:text-primary transition-colors"
+                >
+                  Business Trousers
+                </h5>
+                <p
+                  class="text-on-surface-variant text-sm uppercase tracking-widest font-label mt-1"
+                >
+                  Dry Cleaned &amp; Hand Finished
+                </p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="text-primary-fixed-dim font-headline text-2xl"
+                  >$18</span
+                >
+                <span
+                  class="material-symbols-outlined text-on-surface-variant/30 text-sm"
+                  data-icon="add_circle"
+                  >add_circle</span
+                >
+              </div>
+            </div>
+            <div
+              class="group flex justify-between items-end pb-4 border-b border-white/5 hover:border-primary/30 transition-colors duration-500"
+            >
+              <div>
+                <h5
+                  class="font-headline text-2xl font-bold group-hover:text-primary transition-colors"
+                >
+                  Two-Piece Suite
+                </h5>
+                <p
+                  class="text-on-surface-variant text-sm uppercase tracking-widest font-label mt-1"
+                >
+                  Signature Valet Treatment
+                </p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="text-primary-fixed-dim font-headline text-2xl"
+                  >$45</span
+                >
+                <span
+                  class="material-symbols-outlined text-on-surface-variant/30 text-sm"
+                  data-icon="add_circle"
+                  >add_circle</span
+                >
+              </div>
+            </div>
+            <div
+              class="group flex justify-between items-end pb-4 border-b border-white/5 hover:border-primary/30 transition-colors duration-500"
+            >
+              <div>
+                <h5
+                  class="font-headline text-2xl font-bold group-hover:text-primary transition-colors"
+                >
+                  Evening Gown
+                </h5>
+                <p
+                  class="text-on-surface-variant text-sm uppercase tracking-widest font-label mt-1"
+                >
+                  Delicate Fabric Specialist
+                </p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="text-primary-fixed-dim font-headline text-2xl"
+                  >From $60</span
+                >
+                <span
+                  class="material-symbols-outlined text-on-surface-variant/30 text-sm"
+                  data-icon="add_circle"
+                  >add_circle</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="mt-16 text-center text-on-surface-variant text-sm italic">
+            * All prices exclude local taxes. Guest laundry collected before 10
+            AM will be returned by 8 PM the same day.
+          </div>
+        </div>
+      </section>
+      <!-- Final CTA Section with Image Bleed -->
+      <section class="mt-32 px-12 overflow-hidden">
+        <div
+          class="relative bg-surface-container-highest rounded-2xl p-16 md:p-24 flex flex-col items-center text-center"
+        >
+          <div class="absolute inset-0 opacity-10">
+            <img
+              alt="Texture background"
+              class="w-full h-full object-cover"
+              data-alt="Macro texture of premium Egyptian cotton fabric with subtle weave patterns and soft shadows"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbj9GUTiickgq08S6Fpx-5XBA2zmNXCRd9ZnIgilan2ctSnBGwZUi1a8EHFY7T02nB6qBeNmo0NipLPBrvdG5c_ks38d-XXT2GGEreAJRS6Uyqt6dZqIGF2RPgu-svsS2a2SpIR9WY9fAoG0nvdSBkIy8amc_bvTVfYb2F7Zz5ZXV-771B8TzT7PMUkhozznRXh6CRW3BYWOmxw-JJ_HVEOilesPOOw_4zFHpEOw3hJGCFQ54KDDNid42lytD8JQDoTBpOl_-m_A"
+            />
+          </div>
+          <div class="relative z-10">
+            <h2 class="font-headline text-5xl md:text-7xl font-bold mb-8">
+              Ready for your evening?
+            </h2>
+            <p class="text-on-surface-variant text-xl max-w-2xl mx-auto mb-12">
+              Let us handle the details while you enjoy the lounge. Our valets
+              are available on every floor for immediate collection.
+            </p>
+            <button
+              class="signature-gradient text-white px-12 py-6 rounded-full font-black uppercase tracking-widest text-sm hover:shadow-[0_0_30px_rgba(211,47,47,0.4)] transition-all"
+            >
+              Request Pickup Now
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+     <!-- Footer -->
+    <footer
+      class="bg-[#0E0E0E] w-full py-16 px-6 md:px-12 tonal-shift-from-surface"
+    >
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+        <div class="space-y-6">
+          <div
+            class="font-['Noto_Serif'] text-lg text-[#D32F2F] font-black uppercase tracking-widest"
+          >
+            YSD Hotel
+          </div>
+          <p class="text-gray-500 font-['Inter'] leading-relaxed text-sm">
+            Redefining luxury through reliability and sustainable comfort. 24/7
+            power, premium amenities, and the modern touch.
+          </p>
+          <div class="flex gap-4">
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined text-sm" data-icon="share"
+                >share</span
+              ></a
+            >
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined text-sm" data-icon="mail"
+                >mail</span
+              ></a
+            >
+            <a
+              class="w-8 h-8 rounded-full border border-outline-variant/30 flex items-center justify-center text-gray-400 hover:text-[#D32F2F] transition-colors"
+              href="#"
+              ><span
+                class="material-symbols-outlined text-sm"
+                data-icon="public"
+                >public</span
+              ></a
+            >
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Navigation</h4>
+          <ul class="space-y-3 font-['Inter'] text-sm">
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Rooms</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Restaurant</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >About</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Company</h4>
+          <ul class="space-y-3 font-['Inter'] text-sm">
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Privacy Policy</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Terms of Service</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Sustainability</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-gray-500 hover:text-[#D32F2F] transition-colors duration-400"
+                href="#"
+                >Careers</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-headline font-bold mb-6">Contact</h4>
+          <div class="space-y-4 font-['Inter'] text-sm text-gray-500">
+            <div class="flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="location_on"
+                >location_on</span
+              >
+              <span>Tipper Road, Nsukara, Uyo, Akwa Ibom State</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="call"
+                >call</span
+              >
+              <span>+234 800 YSD HOTEL</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span
+                class="material-symbols-outlined text-primary text-sm"
+                data-icon="bolt"
+                >bolt</span
+              >
+              <span>24/7 Guaranteed Power</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-16 pt-8 border-t border-outline-variant/10 text-center">
+        <p class="text-gray-500 text-xs font-['Inter']">
+          © 2024 YSD Hotel. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+  <script src="src/app.js"></script>
+</html>
