@@ -22,7 +22,7 @@
       class="fixed top-0 w-full z-50 bg-[#131313]/70 backdrop-blur-md shadow-[0_40px_40px_0_rgba(147,0,16,0.05)]"
     >
       <div
-        class="flex justify-between items-center px-12 py-6 w-full max-w-full"
+        class="flex justify-between items-center px-6 md:px-12 py-6 w-full max-w-full"
       >
         <div
           class="text-2xl font-['Noto_Serif'] font-black uppercase tracking-widest text-white"
@@ -42,7 +42,9 @@
             href="rooms.html"
             >Rooms</a
           >
-          <a class="text-[#D32F2F] border-b-2 border-[#D32F2F] pb-1" href="restaurant.html"
+          <a
+            class="text-[#D32F2F] border-b-2 border-[#D32F2F] pb-1"
+            href="restaurant.html"
             >Restaurant</a
           >
           <a
@@ -61,13 +63,71 @@
             >Contact</a
           >
         </div>
+        <!-- Hamburger Button -->
         <button
-          class="editorial-gradient text-on-primary-fixed font-bold px-8 py-3 rounded-xl scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:opacity-90"
+          id="hamburger-btn"
+          type="button"
+          class="md:hidden flex items-center justify-center z-50 p-2 focus:outline-none cursor-pointer bg-white/10 border border-white/30 rounded-lg hover:bg-white/20 transition-all"
+          aria-label="Toggle menu"
+        >
+          <span class="material-symbols-outlined text-white text-2xl"
+            >menu</span
+          >
+        </button>
+        <button
+          class="hidden md:flex cta-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:shadow-lg"
         >
           Book Now
         </button>
       </div>
     </nav>
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden fixed top-20 left-0 right-0 bg-[#131313]/95 backdrop-blur-md z-40 md:hidden shadow-lg"
+    >
+      <div
+        class="flex flex-col space-y-0 px-6 py-4 font-['Noto_Serif'] font-bold tracking-tight"
+      >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="index.html"
+          >Home</a
+        >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="rooms.html"
+          >Rooms</a
+        >
+        <a
+          class="text-[#D32F2F] border-l-4 border-[#D32F2F] px-4 py-3 block"
+          href="restaurant.html"
+          >Restaurant</a
+        >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="lounge.html"
+          >Lounge</a
+        >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="about.html"
+          >About</a
+        >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="contact.html"
+          >Contact</a
+        >
+        <div class="border-t border-outline-variant/10 mt-4 pt-4">
+          <button
+            class="cta-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:shadow-lg w-full"
+          >
+            Book Now
+          </button>
+        </div>
+      </div>
+    </div>
     <!-- Hero Section -->
     <header
       class="relative h-screen flex items-center justify-center overflow-hidden"
@@ -175,9 +235,9 @@
       </div>
     </section>
     <!-- Service Mode Selector -->
-    <section class="pb-24 px-12 bg-background">
+    <section class="pb-24 px-6 md:px-12 bg-background">
       <div
-        class="max-w-7xl mx-auto bg-surface-container-high p-4 rounded-full flex flex-wrap justify-center gap-4 max-w-2xl shadow-2xl border border-outline-variant/10"
+        class="max-w-2xl mx-auto bg-surface-container-high p-4 rounded-full flex flex-wrap justify-center gap-4 shadow-2xl border border-outline-variant/10"
       >
         <button
           class="px-8 py-3 rounded-full bg-primary-container text-white font-bold transition-all duration-400"
@@ -397,7 +457,7 @@
         </div>
       </div>
     </section>
-  <!-- Footer -->
+    <!-- Footer -->
     <footer
       class="bg-[#0E0E0E] w-full py-16 px-6 md:px-12 tonal-shift-from-surface"
     >

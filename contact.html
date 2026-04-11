@@ -18,60 +18,121 @@
   <body
     class="bg-background text-on-background font-body selection:bg-primary-container selection:text-white"
   >
-    <!-- TopNavBar (Shared Component) -->
+    <!-- TopNavBar -->
     <nav
       class="fixed top-0 w-full z-50 bg-[#131313]/70 backdrop-blur-md shadow-[0_40px_40px_0_rgba(147,0,16,0.05)]"
     >
       <div
-        class="flex justify-between items-center px-12 py-6 w-full max-w-full"
+        class="flex justify-between items-center px-6 md:px-12 py-6 w-full max-w-full"
       >
         <div
           class="text-2xl font-['Noto_Serif'] font-black uppercase tracking-widest text-white"
         >
           YSD Hotel
         </div>
-        <div class="hidden md:flex gap-10 items-center">
+        <!-- Desktop Links -->
+        <div
+          class="hidden md:flex items-center space-x-8 font-['Noto_Serif'] font-bold tracking-tight"
+        >
           <a
-            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            class="text-gray-300 hover:text-white transition-colors duration-400"
             href="index.html"
             >Home</a
           >
           <a
-            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            class="text-gray-300 hover:text-white transition-colors duration-400"
             href="rooms.html"
             >Rooms</a
           >
           <a
-            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            class="text-gray-300 hover:text-white transition-colors duration-400"
             href="restaurant.html"
             >Restaurant</a
           >
           <a
-            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            class="text-gray-300 hover:text-white transition-colors duration-400"
             href="lounge.html"
             >Lounge</a
           >
           <a
-            class="text-gray-300 hover:text-white transition-colors duration-400 font-['Noto_Serif'] font-bold tracking-tight"
+            class="text-gray-300 hover:text-white transition-colors duration-400"
             href="about.html"
             >About</a
           >
           <a
-            class="text-[#D32F2F] border-b-2 border-[#D32F2F] pb-1 font-['Noto_Serif'] font-bold tracking-tight"
+            class="text-[#D32F2F] border-b-2 border-[#D32F2F] pb-1"
             href="contact.html"
             >Contact</a
           >
         </div>
+        <!-- Hamburger Button -->
         <button
-          class="bg-signature-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:scale-90 transition-all duration-200"
+          id="hamburger-btn"
+          type="button"
+          class="md:hidden flex items-center justify-center z-50 p-2 focus:outline-none cursor-pointer bg-white/10 border border-white/30 rounded-lg hover:bg-white/20 transition-all"
+          aria-label="Toggle menu"
+        >
+          <span class="material-symbols-outlined text-white text-2xl"
+            >menu</span
+          >
+        </button>
+        <button
+          class="hidden md:flex cta-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:shadow-lg"
         >
           Book Now
         </button>
       </div>
     </nav>
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden fixed top-20 left-0 right-0 bg-[#131313]/95 backdrop-blur-md z-40 md:hidden shadow-lg"
+    >
+      <div
+        class="flex flex-col space-y-0 px-6 py-4 font-['Noto_Serif'] font-bold tracking-tight"
+      >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="index.html"
+          >Home</a
+        >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="rooms.html"
+          >Rooms</a
+        >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="restaurant.html"
+          >Restaurant</a
+        >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="lounge.html"
+          >Lounge</a
+        >
+        <a
+          class="text-gray-300 hover:text-white border-l-4 border-transparent hover:border-[#D32F2F] px-4 py-3 block transition-all duration-300"
+          href="about.html"
+          >About</a
+        >
+        <a
+          class="text-[#D32F2F] border-l-4 border-[#D32F2F] px-4 py-3 block"
+          href="contact.html"
+          >Contact</a
+        >
+        <div class="border-t border-outline-variant/10 mt-4 pt-4">
+          <button
+            class="cta-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:shadow-lg w-full"
+          >
+            Book Now
+          </button>
+        </div>
+      </div>
+    </div>
     <main class="pt-32 pb-24">
       <!-- Hero Header -->
-      <section class="px-12 mb-20 text-center md:text-left">
+      <section class="px-6 md:px-12 mb-20 text-center md:text-left">
         <span
           class="block text-primary text-xs tracking-[0.2em] font-label uppercase mb-4"
           >Inquiry &amp; Support</span
@@ -84,7 +145,7 @@
       </section>
       <!-- Main Content Grid -->
       <section
-        class="px-12 max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16"
+        class="px-6 md:px-12 max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16"
       >
         <!-- Left Column: Contact Details -->
         <div class="lg:col-span-5 space-y-12">

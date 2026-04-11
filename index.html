@@ -64,13 +64,71 @@
             >Contact</a
           >
         </div>
+        <!-- Hamburger Button -->
         <button
-          class="cta-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:shadow-lg"
+          id="hamburger-btn"
+          type="button"
+          class="md:hidden flex items-center justify-center z-50 ml-4 p-2 focus:outline-none cursor-pointer bg-white/10 border border-white/30 rounded-lg hover:bg-white/20 transition-all"
+          aria-label="Toggle menu"
+        >
+          <span class="material-symbols-outlined text-white text-2xl"
+            >menu</span
+          >
+        </button>
+        <button
+          class="hidden md:flex cta-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:shadow-lg"
         >
           Book Now
         </button>
       </div>
     </nav>
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden fixed top-20 left-0 right-0 bg-[#131313]/95 backdrop-blur-md z-40 md:hidden shadow-lg"
+    >
+      <div
+        class="flex flex-col space-y-0 px-6 py-4 font-['Noto_Serif'] font-bold tracking-tight"
+      >
+        <a
+          class="text-[#D32F2F] border-l-4 border-[#D32F2F] px-4 py-3 block"
+          href="index.html"
+          >Home</a
+        >
+        <a
+          class="text-gray-300 hover:text-white px-4 py-3 block transition-colors duration-400"
+          href="rooms.html"
+          >Rooms</a
+        >
+        <a
+          class="text-gray-300 hover:text-white px-4 py-3 block transition-colors duration-400"
+          href="restaurant.html"
+          >Restaurant</a
+        >
+        <a
+          class="text-gray-300 hover:text-white px-4 py-3 block transition-colors duration-400"
+          href="lounge.html"
+          >Lounge</a
+        >
+        <a
+          class="text-gray-300 hover:text-white px-4 py-3 block transition-colors duration-400"
+          href="about.html"
+          >About</a
+        >
+        <a
+          class="text-gray-300 hover:text-white px-4 py-3 block transition-colors duration-400"
+          href="contact.html"
+          >Contact</a
+        >
+        <div class="border-t border-outline-variant/10 mt-4 pt-4">
+          <button
+            class="cta-gradient px-8 py-3 rounded-xl font-bold text-on-primary-container scale-95 active:duration-200 transition-all duration-600 ease-in-out hover:shadow-lg w-full"
+          >
+            Book Now
+          </button>
+        </div>
+      </div>
+    </div>
     <main>
       <!-- Hero Section -->
       <section
